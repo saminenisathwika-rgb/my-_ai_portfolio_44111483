@@ -1,7 +1,0 @@
-streamlit>=1.40
-pandas>=2.0
-groq>=0.30
-pymongo>=4.6
-dnspython>=2.4
-certifi
-python-dotenv>=1.0
